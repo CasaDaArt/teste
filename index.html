@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Tiling & Bathroom Renovations</title>
+    <style>
+        /* --- DESIGN SYSTEM --- */
+        :root {
+            --primary-color: #1a252f; /* Dark Professional Slate */
+            --accent-color: #c5a059;  /* Elegant Gold/Brass */
+            --bg-light: #f8f9fa;
+            --text-dark: #333333;
+            --text-muted: #666666;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        /* --- LAYOUT UTILITIES --- */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px 20px;
+        }
+
+        .text-center { text-align: center; }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                        url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2070') no-repeat center center/cover;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px; }
+        .hero p { font-size: 1.25rem; max-width: 700px; margin-bottom: 40px; opacity: 0.9; }
+
+        /* --- BUTTONS --- */
+        .btn {
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 18px 35px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+            border: none;
+        }
+        .btn:hover { background-color: #a68545; transform: translateY(-2px); }
+
+        /* --- SERVICES GRID --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: var(--bg-light);
+            padding: 40px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .card:hover { box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .card h3 { color: var(--primary-color); margin-bottom: 15px; }
+
+        /* --- GALLERY --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+        .gallery-caption { padding: 15px 0; }
+
+        /* --- FAQ SECTION --- */
+        .faq-box {
+            max-width: 800px;
+            margin: 50px auto 0;
+            text-align: left;
+        }
+        .faq-item {
+            border-bottom: 1px solid #ddd;
+            padding: 20px 0;
+        }
+        .faq-item strong { display: block; font-size: 1.1rem; color: var(--primary-color); margin-bottom: 10px; }
+
+        /* --- CONTACT SECTION --- */
+        .contact-area {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 40px auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .contact-form input, .contact-form textarea {
+            padding: 15px;
+            border-radius: 4px;
+            border: none;
+            font-size: 1rem;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #111;
+            color: #888;
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* --- MOBILE RESPONSIVENESS --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .gallery-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Masterful Tiling. <br> Modern Bathrooms.</h1>
+        <p>Premium renovation services for homeowners who value precision, durability, and high-end design.</p>
+        <a href="#contact" class="btn">Book a Free Consultation</a>
+    </section>
+
+    <section class="container">
+        <div class="text-center">
+            <h2 style="font-size: 2.5rem;">Our Services</h2>
+            <div style="width: 60px; height: 4px; background: var(--accent-color); margin: 20px auto;"></div>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Full Bathroom Remodels</h3>
+                <p>We manage everything from demolition and plumbing to the final fixtures, ensuring a stress-free transformation.</p>
+            </div>
+            <div class="card">
+                <h3>Custom Tile Work</h3>
+                <p>Specializing in herringbone patterns, large format tiles, and intricate mosaic designs for walls and floors.</p>
+            </div>
+            <div class="card">
+                <h3>Wet Rooms & Showers</h3>
+                <p>Expert waterproofing and curbless shower installations designed for safety and modern aesthetics.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" style="background-color: #fafafa;">
+        <div class="text-center">
+            <h2 style="font-size: 2.5rem;">Recent Transformations</h2>
+            <p>A glimpse at our craftsmanship and attention to detail.</p>
+        </div>
+        <div class="gallery-grid" style="margin-top: 50px;">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1620626011761-9963d7b69763?q=80&w=2070" alt="Modern Bathroom">
+                <div class="gallery-caption">
+                    <strong>The Minimalist Suite</strong>
+                    <p style="color: var(--text-muted);">Matte black fixtures with marble-effect porcelain.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?q=80&w=1974" alt="Tile Detail">
+                <div class="gallery-caption">
+                    <strong>Geometric Precision</strong>
+                    <p style="color: var(--text-muted);">Custom floor-to-ceiling tiling for a luxury wet room.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="text-center">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-box">
+            <div class="faq-item">
+                <strong>How long does a renovation take?</strong>
+                <p>A standard full bathroom remodel typically takes 14-21 business days from demolition to completion.</p>
+            </div>
+            <div class="faq-item">
+                <strong>Do you provide a warranty?</strong>
+                <p>Yes, we provide a 5-year guarantee on our workmanship and honor all manufacturer warranties on materials used.</p>
+            </div>
+            <div class="faq-item">
+                <strong>Is a deposit required?</strong>
+                <p>We typically require a 30% deposit to secure your start date and cover initial material costs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-area container">
+        <div class="text-center">
+            <h2 style="font-size: 2.5rem;">Let's Discuss Your Project</h2>
+            <p>Enter your details below and we will contact you within 24 hours.</p>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number">
+            <textarea rows="5" placeholder="Tell us about your project (e.g. tile only, full remodel, etc.)" required></textarea>
+            <button type="submit" class="btn">Request My Quote</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Your Company Name. All Rights Reserved.</p>
+        <p>Expert Tile Installation & Luxury Bathroom Renovation Specialists</p>
+    </footer>
+
+</body>
+</html>
+
+
